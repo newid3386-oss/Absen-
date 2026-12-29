@@ -1,0 +1,6 @@
+{
+  "name": "Smart Absensi SDN Tangerang 6",
+  "description": "Sistem Informasi Kehadiran dan Manajemen Pegawai SD Negeri Tangerang 6 dengan Geofencing GPS, Tanda Tangan Digital, dan Persetujuan Cuti/Izin.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
